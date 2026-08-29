@@ -10,12 +10,17 @@ A modern and responsive e-commerce website created as a frontend development pro
 
 ## ✨ Features
 
-* Responsive design
-* Modern user interface
-* Product sections
-* Navigation menu
-* User-friendly layout
+* Modern homepage and hero section
+* Product categories
+* Featured products
+* Product category filtering
+* Quick View option
+* Add to Bag functionality
+* Sale section with countdown
+* Shopping cart
+* Newsletter subscription
+* Responsive and user-friendly design
 
 ## 🌐 Live Demo
 
-https://fronted-studio.github.io/E-Commerce-Website/
+[View Live Website](https://fronted-studio.github.io/E-Commerce-Website/)
