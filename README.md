@@ -18,4 +18,4 @@ A modern and responsive e-commerce website created as a frontend development pro
 
 ## 🌐 Live Demo
 
-View the live website to explore the project.
+https://fronted-studio.github.io/E-Commerce-Website/
